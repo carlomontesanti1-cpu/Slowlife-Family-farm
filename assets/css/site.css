@@ -919,3 +919,8 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .yt-clean .sound-icon, .vm-clean .sound-icon { opacity: 0; transition: opacity .5s ease; }
 .yt-clean.is-live .sound-icon, .vm-clean.is-live .sound-icon { opacity: .85; }
 .terms ul { color: var(--text); max-width: 720px; margin: 12px 0; padding-left: 22px; } .terms li { margin: 0 0 8px; } .terms section { scroll-margin-top: 96px; }
+
+.os-cv-top { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(24px, 5vw, 72px); align-items: center; }
+.os-cv-photo { margin: 0; }
+.os-cv-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
+@media (min-width: 860px) { .os-cv-top { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); } .os-cv-photo { max-width: 460px; justify-self: end; width: 100%; } }
