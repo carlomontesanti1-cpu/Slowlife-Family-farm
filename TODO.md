@@ -29,3 +29,4 @@
 - Fixed: end time said "about 3:30 PM" in three page headers (now 3:30–4:00 PM); wrong share link on the 404 page; sitemap dates; 12 unused files removed.
 - Still open: privacy page and cookie notice; domain not yet pointed here; hero film is 13 MB; honey is named in tastings but not in the menu; "email before booking" next to direct Book Now buttons; several Our Story photos are screenshots; YouTube films show YouTube's own buttons.
 - Done 30 Nov: six heaviest videos re-encoded (53 MB to 22 MB), large photos recompressed, privacy.html added and linked in every footer. Privacy text needs a lawyer's read; no consent banner yet.
+- Done 30 Nov: cookie notice (Accept / Reject / X). YouTube, Vimeo and Trustindex load only after Accept; 'Cookie settings' link in every footer. Google Fonts and the TicketingHub calendar still load without asking.

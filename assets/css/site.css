@@ -934,3 +934,20 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .os-cv-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: clamp(8px, 2vw, 24px) 0 clamp(20px, 3vw, 36px); }
 .os-cv-row img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
 @media (min-width: 860px) { .os-cv-row { gap: 16px; max-width: 760px; } }
+
+/* Cookie choice */
+.vm-clean > img { visibility: hidden; }
+.no-consent .yt-clean > img, .no-consent .vm-clean > img { visibility: visible; }
+.no-consent .reviews-widget, .no-consent .reviews-badge { display: none; }
+.ti-slot { display: none; }
+.consent-play { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 16px; border: 0; background: rgba(0,0,0,.28); color: #fff; font: inherit; font-size: 15px; letter-spacing: .12em; text-transform: uppercase; cursor: pointer; text-align: center; }
+.consent-play small { font-size: 12px; letter-spacing: 0; text-transform: none; opacity: .9; max-width: 22ch; line-height: 1.4; }
+.consent-tri { width: 64px; height: 64px; border-radius: 50%; background: rgba(255,255,255,.92); position: relative; }
+.consent-tri::after { content: ""; position: absolute; left: 26px; top: 20px; border-left: 18px solid #111; border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.cookie-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; background: #fff; color: var(--ink, #111); border-top: 1px solid rgba(0,0,0,.15); box-shadow: 0 -8px 30px rgba(0,0,0,.12); padding: 18px clamp(16px, 4vw, 40px) calc(18px + env(safe-area-inset-bottom, 0px)); display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; }
+.cookie-bar p { margin: 0; flex: 1 1 300px; min-width: 0; font-size: 15px; line-height: 1.55; padding-right: 28px; }
+.cookie-bar a { text-decoration: underline; text-underline-offset: 3px; }
+.cookie-btns { display: flex; gap: 10px; flex: 0 0 auto; }
+.cookie-btns button { font: inherit; font-size: 15px; font-weight: 500; padding: 12px 22px; border-radius: 999px; border: 1px solid #111; background: #fff; color: #111; cursor: pointer; min-width: 110px; }
+.cookie-x { position: absolute; top: 6px; right: 10px; width: 36px; height: 36px; border: 0; background: none; font-size: 26px; line-height: 1; cursor: pointer; color: #111; }
+@media (max-width: 420px) { .cookie-btns { width: 100%; } .cookie-btns button { flex: 1 1 0; min-width: 0; } }

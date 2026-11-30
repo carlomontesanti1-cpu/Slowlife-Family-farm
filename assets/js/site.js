@@ -85,6 +85,7 @@
       });
     };
     var startFilm = function (a) {
+      if (document.documentElement.classList.contains('no-consent')) return;
       if (!a.isConnected || a.querySelector('.yt-bg')) return;
       var id = a.dataset.yt, fr = document.createElement('iframe');
       fr.className = 'yt-bg';
@@ -401,6 +402,7 @@
     if (b) b.classList.toggle('is-on', box.dataset.sound === 'on');
   };
   var start = function (box) {
+    if (document.documentElement.classList.contains('no-consent')) return;
     if (box.querySelector('iframe')) return;
     var fr = document.createElement('iframe');
     fr.className = 'yt-bg';
@@ -448,3 +450,47 @@
     });
   });
 })();
+
+// ---------- Cookie choice: films and reviews from other companies load only after "Accept" ----------
+(function () {
+  var KEY = 'sl-consent', root = document.documentElement;
+  var get = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+  var set = function (v) { try { localStorage.setItem(KEY, v); } catch (e) {} };
+  var accept = function () { set('yes'); location.reload(); };
+  var choice = get();
+  if (choice === 'yes') {
+    document.querySelectorAll('.ti-slot[data-ti]').forEach(function (slot) {
+      var sc = document.createElement('script');
+      sc.defer = true; sc.async = true;
+      sc.src = 'https://cdn.trustindex.io/loader.js?' + slot.dataset.ti;
+      slot.replaceWith(sc);
+    });
+  } else {
+    document.querySelectorAll('.yt-clean, .vm-clean').forEach(function (box) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'consent-play';
+      b.innerHTML = '<span class="consent-tri" aria-hidden="true"></span><span>Play film</span><small>Loads from ' + (box.classList.contains('vm-clean') ? 'Vimeo' : 'YouTube') + ', which may set cookies</small>';
+      b.addEventListener('click', accept);
+      box.appendChild(b);
+    });
+  }
+  var bar;
+  var show = function () {
+    if (bar) return;
+    bar = document.createElement('div');
+    bar.className = 'cookie-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Cookie notice');
+    bar.innerHTML = '<button type="button" class="cookie-x" aria-label="Close and continue without these cookies">×</button>' +
+      '<p><strong>Films and reviews.</strong> Our films come from YouTube and Vimeo, and our reviews from Trustindex. They may set cookies. Accept to see them, or continue without. <a href="privacy.html">Privacy and cookies</a></p>' +
+      '<div class="cookie-btns"><button type="button" class="cookie-no">Reject</button><button type="button" class="cookie-yes">Accept</button></div>';
+    document.body.appendChild(bar);
+    var no = function () { var was = get(); set('no'); bar.remove(); bar = null; if (was === 'yes') location.reload(); };
+    bar.querySelector('.cookie-yes').addEventListener('click', accept);
+    bar.querySelector('.cookie-no').addEventListener('click', no);
+    bar.querySelector('.cookie-x').addEventListener('click', no);
+  };
+  if (choice !== 'yes' && choice !== 'no') show();
+  document.querySelectorAll('[data-cookie-settings]').forEach(function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); show(); });
+  });
+})();
+
