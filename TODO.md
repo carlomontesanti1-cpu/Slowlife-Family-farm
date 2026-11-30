@@ -24,3 +24,7 @@
 - Two of three guest quotes are from the same guest.
 - Poetry and Songs parts have no video yet.
 - Luxury restyle option: serif headlines, full-screen first film, edge-to-edge photos (not approved yet).
+
+## From the pre-launch check (30 Nov)
+- Fixed: end time said "about 3:30 PM" in three page headers (now 3:30–4:00 PM); wrong share link on the 404 page; sitemap dates; 12 unused files removed.
+- Still open: privacy page and cookie notice; domain not yet pointed here; hero film is 13 MB; honey is named in tastings but not in the menu; "email before booking" next to direct Book Now buttons; several Our Story photos are screenshots; YouTube films show YouTube's own buttons.
