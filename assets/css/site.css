@@ -951,3 +951,4 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .cookie-btns button { font: inherit; font-size: 15px; font-weight: 500; padding: 12px 22px; border-radius: 999px; border: 1px solid #111; background: #fff; color: #111; cursor: pointer; min-width: 110px; }
 .cookie-x { position: absolute; top: 6px; right: 10px; width: 36px; height: 36px; border: 0; background: none; font-size: 26px; line-height: 1; cursor: pointer; color: #111; }
 @media (max-width: 420px) { .cookie-btns { width: 100%; } .cookie-btns button { flex: 1 1 0; min-width: 0; } }
+.river-clip video { aspect-ratio: 4 / 5; width: 100%; height: auto; object-fit: cover; }
