@@ -14,6 +14,7 @@ Owner: Carlo Montesanti, with Jessie. Audience: American-English-speaking travel
 - `our-story.html` — the tradition, Carlo and Jessie
 - `plan-your-visit.html` — where we are, FAQ, contact
 - `terms.html` — terms and agreements (includes photo/video consent)
+- `privacy.html` — privacy and cookies
 - `assets/css/site.css`, `assets/js/site.js`, `assets/img/`, `assets/video/`
 - The top strip, menu, footer and booking bar are repeated in every page: change them in all pages together.
 
