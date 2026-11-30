@@ -924,3 +924,7 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .os-cv-photo { margin: 0; }
 .os-cv-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
 @media (min-width: 860px) { .os-cv-top { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); } .os-cv-photo { max-width: 460px; justify-self: end; width: 100%; } }
+
+.book-note { max-width: 640px; margin: 14px auto 0; font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
+.book-note a, .faq a[href^="mailto"] { text-decoration: underline; text-underline-offset: 3px; }
+.os-ruin { display: block; width: 100%; height: auto; border-radius: 4px; margin: 0 0 clamp(20px, 3vw, 32px); }
