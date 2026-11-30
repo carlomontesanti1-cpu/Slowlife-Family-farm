@@ -411,7 +411,11 @@
     fr.setAttribute('tabindex', '-1');
     fr.setAttribute('aria-hidden', 'true');
     fr.title = '';
-    fr.addEventListener('load', function () { [400, 1500].forEach(function (ms) { setTimeout(function () { sync(box); }, ms); }); });
+    fr.addEventListener('load', function () {
+      [400, 1500].forEach(function (ms) { setTimeout(function () { sync(box); tell(box, 'addEventListener', 'playing'); tell(box, 'addEventListener', 'timeupdate'); }, ms); });
+      setTimeout(function () { box.classList.add('is-live'); }, 3000);
+    });
+    setTimeout(function () { box.classList.add('is-live'); }, 8000);
     box.insertBefore(fr, box.querySelector('[data-vm-sound]'));
     box.classList.add('has-bg');
   };
