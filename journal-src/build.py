@@ -39,7 +39,7 @@ HEAD = '''<!doctype html>
 </head>
 <body>
 '''
-CSSV = '1'
+CSSV = '2'
 def esc(s): return html.escape(s, quote=True)
 def nice(d): return datetime.date.fromisoformat(d).strftime('%B %-d, %Y')
 arts = sorted((json.load(open(f, encoding='utf8')) for f in glob.glob(os.path.join(ROOT, 'journal-src/articles/*.json'))), key=lambda a: a['date'], reverse=True)
