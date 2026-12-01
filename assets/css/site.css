@@ -952,3 +952,11 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .cookie-x { position: absolute; top: 6px; right: 10px; width: 36px; height: 36px; border: 0; background: none; font-size: 26px; line-height: 1; cursor: pointer; color: #111; }
 @media (max-width: 420px) { .cookie-btns { width: 100%; } .cookie-btns button { flex: 1 1 0; min-width: 0; } }
 .river-clip video { aspect-ratio: 4 / 5; width: 100%; height: auto; object-fit: cover; }
+
+/* Plain facts under the home lead, and guest words */
+.plain-facts { margin: 0; width: 100%; max-width: 100%; min-width: 0; font-size: 15px; line-height: 1.6; color: var(--muted); }
+.plain-facts a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.guest-words { text-align: center; }
+.guest-words .quotes { margin-top: clamp(24px, 4vw, 48px); grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); text-align: left; }
+.guest-words .quotes blockquote { font-size: clamp(22px, 2.3vw, 30px); }
+.plain-facts a { display: inline; margin: 0; padding: 0; min-height: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; }
