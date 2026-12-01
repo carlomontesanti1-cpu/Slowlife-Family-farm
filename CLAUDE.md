@@ -27,7 +27,14 @@ Owner: Carlo Montesanti, with Jessie. Audience: American-English-speaking travel
 6. No BBC / Netflix claims. No tours or hikes. No product promotion. No newsletter.
 7. Videos matter: show them big, never as small thumbnails.
 8. Price €150 per adult, €75 per child aged 2 to 13, under 2 free. 9:30 AM to 3:30/4:00 PM. Do not state the number of guests anywhere on the site.
-9. Use only the farm's own photos and videos.
+9. Use only the farm's own photos and videos for the farm, its food and its people. Exception: Journal articles about other places (towns, sights, reserves) get photos from Wikimedia Commons, with photographer, link and license in the caption. Never use a Wikimedia photo to show the farm.
 10. Everything must be responsive, always. Every photo, video, text block, menu or section that is added or changed has to work from a 320px phone to a 1920px monitor: no sideways scrolling, no clipped or overlapping text, no media wider than its frame. Check at phone, tablet and desktop widths before publishing.
 
 See `TODO.md` for what is still open.
+
+## Journal (www.slowlifefamilyfarm.com/journal/)
+- Source: `journal-src/articles/*.json` (one file per article) and `journal-src/build.py`. Run `python3 journal-src/build.py` from the repo root; it writes `journal/`.
+- Publishing: commit to `main`, then `git branch -D journal; git subtree split --prefix=journal -b journal; git push -f origin journal`, then call the Hostinger connector operation `hosting_git_deploy-website-repository` with username `u896473139`, domain `slowlifefamilyfarm.com`, repository_url `https://github.com/carlomontesanti1-cpu/Slowlife-Family-farm.git`, branch `journal`, directory `journal`. This only touches `public_html/journal`. Never deploy to the document root: `public_html/blog` holds the WordPress blog.
+- Carlo's standing instruction (Dec 2, 2026): for every Journal article, search Wikimedia Commons for photos of the places named and add them without asking him. Use `journal-src/wikimedia.py` to search; download the 1280px thumbnail from upload.wikimedia.org with pauses (the site rate-limits); look at each photo before using it; credit in the caption.
+- Article rules: the Brand Voice, Target Audience, Topics to Avoid and Key Themes agreed on Dec 1, 2026: we/you, American English, short plain sentences, no exclamation marks, no long dashes, answer first, name towns, sights and dishes only (never businesses), mention our day once, end with questions and answers, never invent facts, prices or reviews. Leave out the word "organic" until Carlo decides. Two articles a week at most.
+- Check every page at 320, 768, 1280 and 1920 before publishing.
