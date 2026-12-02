@@ -39,9 +39,28 @@ HEAD = '''<!doctype html>
 </head>
 <body>
 '''
-CSSV = '3'
+CSSV = '4'
 def esc(s): return html.escape(s, quote=True)
 def nice(d): return datetime.date.fromisoformat(d).strftime('%B %-d, %Y')
+PHOTOS = json.load(open(os.path.join(ROOT, 'journal-src/photos.json'), encoding='utf8'))
+CREDITS = json.load(open(os.path.join(ROOT, 'journal-src/credits.json'), encoding='utf8'))
+LICENSES = {'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/', 'CC BY 2.5': 'https://creativecommons.org/licenses/by/2.5/', 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/'}
+def figure(key):
+    ph = PHOTOS[key]; credit = ''
+    if key in CREDITS:
+        c = CREDITS[key]; lic = c['license']
+        lic_html = f'<a href="{LICENSES[lic]}" rel="nofollow noopener" target="_blank">{esc(lic)}</a>' if lic in LICENSES else esc(lic)
+        credit = f' <span class="jr-credit">Photo: <a href="{c["page"]}" rel="nofollow noopener" target="_blank">{esc(c["artist"])}, Wikimedia Commons</a>, {lic_html}.</span>'
+    return f'<figure><img src="/journal/img/{key}.jpg" alt="{esc(ph["alt"])}" loading="lazy" width="1600" height="1067"><figcaption>{esc(ph["caption"])}{credit}</figcaption></figure>'
+def with_photos(a):
+    body = a['body']; missing = []
+    def rep(m):
+        key = a.get('section_photos', {}).get(html.unescape(m.group(1)))
+        if not key: missing.append(m.group(1)); return m.group(0)
+        return m.group(0) + '\n' + figure(key)
+    body = re.sub(r'<h2>(.*?)</h2>', rep, body)
+    if missing: print('NO PHOTO under:', a['slug'], missing)
+    return body
 arts = sorted((json.load(open(f, encoding='utf8')) for f in glob.glob(os.path.join(ROOT, 'journal-src/articles/*.json'))), key=lambda a: a['date'], reverse=True)
 for a in arts:
     url = f"{SITE}/journal/{a['slug']}/"
@@ -60,7 +79,7 @@ for a in arts:
 </header>
 <img class="jr-hero" src="/journal/img/{a['image']}" alt="{esc(a['image_alt'])}" width="1600" height="1067">
 <div class="jr-body">
-{a['body']}
+{with_photos(a)}
 <h2>Questions and answers</h2>
 <div class="jr-faq">
 {faq}</div>

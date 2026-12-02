@@ -1,0 +1,51 @@
+{
+ "ortigia-piazza-duomo": {
+  "artist": "Rosaria Privitera Saggio",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siracusa,_Ortigia,_Piazza_Duomo.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "siracusa-greek-theatre": {
+  "artist": "Allie_Caulfield",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Teatro_Greco_(Siracusa).jpg",
+  "w": 1280,
+  "h": 852
+ },
+ "noto-cathedral": {
+  "artist": "Berthold Werner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto_Cathedral_BW_2025-04-26_11-08-40.jpg",
+  "w": 1280,
+  "h": 867
+ },
+ "vendicari-tonnara": {
+  "artist": "Einaz80",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tonnara_Vendicari_(2017).jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "ortigia-market": {
+  "artist": "Giovanni Dall'Orto",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:4551_-_Mercato_di_Ortigia,_Siracusa_-_Foto_Giovanni_Dall%27Orto,_20_marzo_2014.jpg",
+  "w": 1280,
+  "h": 855
+ },
+ "pantalica": {
+  "artist": "DQSMAMA",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Necropoli_di_Pantalica_landscape.jpg",
+  "w": 1280,
+  "h": 857
+ },
+ "marzamemi-square": {
+  "artist": "Davide Mauro",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piazza_di_Marzamemi_02.jpg",
+  "w": 1280,
+  "h": 960
+ }
+}

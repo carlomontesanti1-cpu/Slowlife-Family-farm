@@ -20,3 +20,22 @@ if __name__=='__main__':
         print('==',q)
         for o in search(q): print(f"  {o['w']}x{o['h']} | {o['license']} | {o['artist']} | {o['title']}")
         time.sleep(2)
+
+def fetch(query, title, key, imgdir, creditsfile, tries=6):
+    """Download the 1280px version of a Commons file into imgdir/key.jpg and record its credit."""
+    import os
+    from PIL import Image
+    o = [x for x in search(query, 12) if x['title'] == title][0]
+    u = o['url'].split('?')[0]; name = u.rsplit('/', 1)[1]
+    t = u.replace('/commons/', '/commons/thumb/') + '/1280px-' + name
+    tmp = '/tmp/' + key + '.dl'
+    for i in range(tries):
+        r = subprocess.run(['curl', '-s', '-m', '60', '-A', UA, '-o', tmp, '-w', '%{http_code}', t], capture_output=True, text=True)
+        if r.stdout == '200': break
+        time.sleep(20)
+    im = Image.open(tmp).convert('RGB')
+    im.save(os.path.join(imgdir, key + '.jpg'), quality=84, optimize=True, progressive=True)
+    c = json.load(open(creditsfile)) if os.path.exists(creditsfile) else {}
+    c[key] = {'artist': o['artist'], 'license': o['license'], 'page': o['page'], 'w': im.size[0], 'h': im.size[1]}
+    json.dump(c, open(creditsfile, 'w'), indent=1, ensure_ascii=False)
+    return c[key]
