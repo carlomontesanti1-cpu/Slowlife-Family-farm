@@ -963,3 +963,7 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 /* Guest words sit close under the booking block: one gap, not two */
 .price + .guest-words { padding-top: 0; }
 .guest-words { padding-bottom: clamp(40px, 5vw, 72px); }
+.cook-film .sl-clip { max-width: 520px; margin: 0 auto; }
+/* Wide film on Our Story */
+.os-open-film { margin: 0 0 clamp(20px, 3vw, 32px); }
+.sl-clip.wide-clip video { aspect-ratio: 16 / 9; }
