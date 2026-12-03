@@ -984,7 +984,8 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .contact-actions .btn { flex: 1 1 220px; max-width: 260px; padding: 15px 22px; }
 .contact-block > a { padding: 9px 0; font-size: 14px; }
 .contact-block .small-note { margin-top: 6px; font-size: 12.5px; }
-.bookbar .info { flex: 1 1 auto; text-align: center; text-wrap: balance; }
+.bookbar .info { flex: 0 1 auto; margin-left: auto; text-align: center; text-wrap: balance; }
+@media (min-width: 700px) { .bookbar { position: sticky; } .bookbar .info { position: absolute; left: 50%; transform: translateX(-50%); margin: 0; white-space: nowrap; } .bookbar .btn { margin-left: auto; } }
 .bookbar .wa-bar { flex: none; order: -1; width: 42px; height: 42px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: #2A4D4C; color: #FFFFFF; text-decoration: none; }
 .bookbar .wa-bar .wa-svg { width: 22px; height: 22px; }
 .bookbar .wa-bar:hover { background: #1F3A39; color: #FFFFFF; }
