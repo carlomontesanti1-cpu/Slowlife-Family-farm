@@ -984,17 +984,10 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .contact-actions .btn { flex: 1 1 220px; max-width: 260px; padding: 15px 22px; }
 .contact-block > a { padding: 9px 0; font-size: 14px; }
 .contact-block .small-note { margin-top: 6px; font-size: 12.5px; }
-.wa-float { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: calc(104px + env(safe-area-inset-bottom)); z-index: 6; display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 54px; min-width: 54px; background: #2A4D4C; color: #FFFFFF; text-decoration: none; border-radius: 999px; box-shadow: 0 8px 24px rgba(17,17,17,.2), 0 0 0 1px rgba(255,255,255,.7); font-size: 14px; font-weight: 500; letter-spacing: 0.02em; transition: opacity .25s ease, transform .25s ease, background .2s ease; }
-.wa-float .wa-svg { width: 27px; height: 27px; }
-.wa-float .wa-label { display: none; }
-.wa-float:hover { background: #1F3A39; color: #FFFFFF; }
-.wa-float:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-.wa-float.is-hidden { opacity: 0; transform: translateY(8px); pointer-events: none; }
-body:has(.cookie-bar) .wa-float { display: none; }
-@media (min-width: 900px) {
-  .wa-float { right: 24px; bottom: calc(88px + env(safe-area-inset-bottom)); padding: 0 22px 0 18px; }
-  .wa-float .wa-svg { width: 22px; height: 22px; }
-  .wa-float .wa-label { display: inline; }
-}
-@media (prefers-reduced-motion: reduce) { .wa-float { transition: none; } }
-@media print { .wa-float { display: none; } }
+.bookbar .wa-bar { flex: none; margin-left: auto; width: 46px; height: 46px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: #2A4D4C; color: #FFFFFF; text-decoration: none; }
+.bookbar .wa-bar .wa-svg { width: 24px; height: 24px; }
+.bookbar .wa-bar:hover { background: #1F3A39; color: #FFFFFF; }
+.bookbar .wa-bar:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.bookbar .btn { padding: 13px 20px; }
+@media (max-width: 420px) { .bookbar { gap: 8px; } .bookbar .btn { padding: 12px 16px; } .bookbar .wa-bar { width: 44px; height: 44px; } .bookbar .info { font-size: 12.5px; } }
+@media print { .wa-bar { display: none; } }
