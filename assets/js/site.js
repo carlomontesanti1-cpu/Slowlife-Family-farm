@@ -498,3 +498,10 @@
   });
 })();
 
+
+/* WhatsApp button: step aside while the footer contact block is on screen */
+(function () {
+  var f = document.querySelector('.wa-float'), c = document.querySelector('.contact-block');
+  if (!f || !c || !('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function (e) { f.classList.toggle('is-hidden', e[0].isIntersecting); }).observe(c);
+})();

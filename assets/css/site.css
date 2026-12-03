@@ -968,3 +968,33 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .os-open-film { margin: 0 0 clamp(20px, 3vw, 32px); }
 .sl-clip.wide-clip video { aspect-ratio: 16 / 9; }
 .menu-film { max-width: 520px; margin: clamp(16px, 2.5vw, 28px) 0; }
+
+/* ---------- WhatsApp and footer contact ---------- */
+.wa-svg { width: 1.3em; height: 1.3em; flex: none; fill: currentColor; }
+.btn.wa, .btn.mail { display: inline-flex; align-items: center; justify-content: center; gap: 0.6em; }
+.btn.wa { background: #2A4D4C; color: #FFFFFF; }
+.btn.wa:hover { background: #1F3A39; color: #FFFFFF; }
+.btn.mail { background: #FFFFFF; color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.btn.mail:hover { background: var(--soft); color: var(--ink); }
+.footer-c .contact-block { margin-top: 30px; width: 100%; max-width: 560px; display: flex; flex-direction: column; align-items: center; padding: 32px 0 8px; border-top: 1px solid var(--line); }
+.contact-block .eyebrow { color: var(--ink); font-weight: 600; letter-spacing: 0.22em; font-size: 12px; }
+.contact-block h3 { margin: 12px 0 0; font-size: clamp(20px, 5vw, 26px); font-weight: 400; line-height: 1.3; color: var(--ink); }
+.contact-block p { margin: 10px 0 0; max-width: 440px; font-size: 14.5px; color: var(--muted); }
+.contact-actions { margin: 22px 0 10px; width: 100%; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.contact-actions .btn { flex: 1 1 220px; max-width: 260px; padding: 15px 22px; }
+.contact-block > a { padding: 9px 0; font-size: 14px; }
+.contact-block .small-note { margin-top: 6px; font-size: 12.5px; }
+.wa-float { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: calc(104px + env(safe-area-inset-bottom)); z-index: 6; display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 54px; min-width: 54px; background: #2A4D4C; color: #FFFFFF; text-decoration: none; border-radius: 999px; box-shadow: 0 8px 24px rgba(17,17,17,.2), 0 0 0 1px rgba(255,255,255,.7); font-size: 14px; font-weight: 500; letter-spacing: 0.02em; transition: opacity .25s ease, transform .25s ease, background .2s ease; }
+.wa-float .wa-svg { width: 27px; height: 27px; }
+.wa-float .wa-label { display: none; }
+.wa-float:hover { background: #1F3A39; color: #FFFFFF; }
+.wa-float:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wa-float.is-hidden { opacity: 0; transform: translateY(8px); pointer-events: none; }
+body:has(.cookie-bar) .wa-float { display: none; }
+@media (min-width: 900px) {
+  .wa-float { right: 24px; bottom: calc(88px + env(safe-area-inset-bottom)); padding: 0 22px 0 18px; }
+  .wa-float .wa-svg { width: 22px; height: 22px; }
+  .wa-float .wa-label { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) { .wa-float { transition: none; } }
+@media print { .wa-float { display: none; } }
