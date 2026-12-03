@@ -9,7 +9,7 @@ def absolutize(s):
     return s.replace('href="/index.html"', 'href="/"').replace('https://blog.slowlifefamilyfarm.com/', '/journal/')
 header = absolutize(src[src.index('<a class="skip"'):src.index('<main')])
 footer = absolutize(src[src.index('</main>') + 7:])
-footer = re.sub(r'site\.js\?v=\d+', 'site.js?v=247', footer)
+footer = re.sub(r'site\.js\?v=\d+', 'site.js?v=248', footer)
 HEAD = '''<!doctype html>
 <html lang="en">
 <head>
@@ -32,7 +32,7 @@ HEAD = '''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=247">
+<link rel="stylesheet" href="/assets/css/site.css?v=248">
 <link rel="stylesheet" href="/journal/journal.css?v={cssv}">
 <script>try{{if(localStorage.getItem('sl-consent')!=='yes')document.documentElement.className+=' no-consent'}}catch(e){{document.documentElement.className+=' no-consent'}}</script>
 {schema}
