@@ -168,7 +168,11 @@
   // ---------- Review widgets (Trustindex) ----------
   // We cannot edit the widget itself, so we tidy it after it loads. This works whether
   // the widget sits in the page or inside a shadow root, and does not rely on its class names.
-  var REVIEWS = 'https://search.google.com/local/reviews?placeid=ChIJKTmjqG7PExMRBcpVudgLpWw';
+  // A tap on our rating opens our own Reviews page, where guests read the reviews.
+  // (The Google reviews address opens on "Rate and review", which asks people to write one.)
+  var ON_REVIEWS = /reviews\.html$/.test(location.pathname);
+  var REVIEWS = ON_REVIEWS ? 'https://www.google.com/maps/place/?q=place_id:ChIJKTmjqG7PExMRBcpVudgLpWw' : '/reviews.html';
+  var openReviews = function () { if (ON_REVIEWS) { window.open(REVIEWS, '_blank', 'noopener'); } else { location.href = REVIEWS; } };
 
   // Footer Google rating: clear Google's gray box (also inside the widget's own shadow DOM), so it sits on white.
   (function () {
@@ -229,7 +233,7 @@
         if (!box.dataset.linked) {
           box.dataset.linked = '1';
           box.style.cursor = 'pointer';
-          box.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); window.open(REVIEWS, '_blank', 'noopener'); }, true);
+          box.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); openReviews(); }, true);
         }
         return;
       }
@@ -265,7 +269,7 @@
     box.style.cursor = 'pointer';
     box.setAttribute('role', 'link');
     box.setAttribute('tabindex', '0');
-    var go = function () { window.open(REVIEWS, '_blank', 'noopener'); };
+    var go = function () { openReviews(); };
     box.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); go(); }, true);
     box.addEventListener('keydown', function (e) { if (e.key === 'Enter') go(); });
   });
@@ -281,7 +285,7 @@
       if (isTiLink || isVerified) {
         e.preventDefault();
         e.stopPropagation();
-        window.open(REVIEWS, '_blank', 'noopener');
+        openReviews();
         return;
       }
     }
