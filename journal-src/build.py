@@ -9,7 +9,7 @@ def absolutize(s):
     return s.replace('href="/index.html"', 'href="/"').replace('https://blog.slowlifefamilyfarm.com/', '/journal/')
 header = absolutize(src[src.index('<a class="skip"'):src.index('<main')])
 footer = absolutize(src[src.index('</main>') + 7:])
-footer = re.sub(r'site\.js\?v=\d+', 'site.js?v=256', footer)
+footer = re.sub(r'site\.js\?v=\d+', 'site.js?v=257', footer)
 HEAD = '''<!doctype html>
 <html lang="en">
 <head>

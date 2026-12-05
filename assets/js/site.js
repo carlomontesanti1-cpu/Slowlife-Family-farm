@@ -171,7 +171,7 @@
   // A tap on our rating opens our own Reviews page, where guests read the reviews.
   // (The Google reviews address opens on "Rate and review", which asks people to write one.)
   var ON_REVIEWS = /reviews\.html$/.test(location.pathname);
-  var REVIEWS = ON_REVIEWS ? 'https://www.google.com/maps/place/?q=place_id:ChIJKTmjqG7PExMRBcpVudgLpWw' : '/reviews.html';
+  var REVIEWS = ON_REVIEWS ? 'https://www.google.com/maps/search/?api=1&query=Slowlife%20Family%20Farm&query_place_id=ChIJKTmjqG7PExMRBcpVudgLpWw' : '/reviews.html';
   var openReviews = function () { if (ON_REVIEWS) { window.open(REVIEWS, '_blank', 'noopener'); } else { location.href = REVIEWS; } };
 
   // Footer Google rating: clear Google's gray box (also inside the widget's own shadow DOM), so it sits on white.
