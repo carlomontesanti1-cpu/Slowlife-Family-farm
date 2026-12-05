@@ -69,7 +69,7 @@ for a in arts:
     schema = [{"@context": "https://schema.org", "@type": "Article", "headline": a['title'], "description": a['desc'], "image": img, "datePublished": a['date'], "dateModified": a.get('updated', a['date']), "inLanguage": "en", "mainEntityOfPage": url, "author": [{"@type": "Person", "name": "Carlo Montesanti", "url": SITE + "/our-story.html#carlo"}, {"@type": "Person", "name": "Jessie Ellen Jowers", "url": SITE + "/our-story.html#jessie"}], "publisher": {"@type": "Organization", "name": "Slowlife Family Farm", "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + "/assets/img/icon-512.png"}}},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"}, {"@type": "ListItem", "position": 2, "name": "Journal", "item": SITE + "/journal/"}, {"@type": "ListItem", "position": 3, "name": a['title'], "item": url}]},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub('<[^>]+>', '', ans)}} for q, ans in a['faq']]}]
-    page = HEAD.format(title=esc(a['title']), desc=esc(a['desc']), url=url, image=img, ogtype='article', cssv=CSSV, schema='<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False) + '</script>')
+    page = HEAD.format(title=esc(a.get('seo_title', a['title'])), desc=esc(a['desc']), url=url, image=img, ogtype='article', cssv=CSSV, schema='<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False) + '</script>')
     page += header + f'''<main id="main" class="jr">
 <article>
 <header class="jr-head">
