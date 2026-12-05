@@ -102,3 +102,19 @@ People and culture
 13. Sicily with kids and grandparents: cooking and outdoor days for the whole family
 14. Private days in Sicily: birthdays, anniversaries, honeymoons and family reunions
 15. Sicilian food and family roots: dishes, seasons and traditions for first-time visitors
+
+## "Things to do" series (Carlo, Dec 5, 2026)
+
+Carlo wants the Journal found for these searches, and wants each article to advise our day too:
+1. Things to do in Noto
+2. Things to do in Siracusa (and Ortigia)
+3. Things to do in Ragusa
+4. Things to do in Modica
+5. Things to do in Scicli
+6. Things to do in Taormina
+7. Things to do in Sicily (last: the guide to the whole island, pointing to the others)
+
+Rules for the series:
+- The title starts with the exact search phrase, and the first two sentences answer it.
+- Each article is built on that town's own real sights and dishes, with checked facts. Never one article with only the town changed.
+- Our day is recommended once per article, with one link, and with the drive time from that town. Confirmed drive times only: Noto 25 minutes, Siracusa and Ortigia 30, Ragusa 45, Catania 1 hour, Taormina 1.5 hours. No drive time for Modica or Scicli until Carlo gives one.
