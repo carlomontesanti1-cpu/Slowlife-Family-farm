@@ -1052,3 +1052,6 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .food-band { padding-bottom: 0; }
 .food-band .food-band-grid { margin-bottom: clamp(44px, 5vw, 64px); }
 .food-band .btn { margin-bottom: clamp(44px, 5vw, 64px); }
+
+.section.gallery:has(+ .section.faq) { padding-bottom: clamp(48px, 6vw, 80px); }
+.section.gallery + .section.faq { padding-top: 0; }
