@@ -1030,3 +1030,8 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 
 .cook .cook-lead-photo { display: block; align-self: flex-start; width: 100%; max-width: 520px; height: auto; aspect-ratio: 1440 / 1500; object-fit: cover; border-radius: 6px; margin: -22px 0 -14px; }
 @media (min-width: 900px) { .cook .cook-lead-photo { margin: -40px 0 -30px; } }
+
+.contact-block > a.private-line { margin: 8px 0 10px; padding: 8px 0; font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
+.contact-block > a.private-line span { padding-bottom: 5px; border-bottom: 1px solid rgba(0,0,0,.35); transition: border-color .2s; }
+.contact-block > a.private-line:hover span { border-bottom-color: var(--ink); }
+@media (max-width: 359px) { .contact-block > a.private-line { font-size: 10px; letter-spacing: 0.16em; } }
