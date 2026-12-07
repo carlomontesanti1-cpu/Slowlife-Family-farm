@@ -32,7 +32,7 @@ HEAD = '''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=264">
+<link rel="stylesheet" href="/assets/css/site.css?v=265">
 <link rel="stylesheet" href="/journal/journal.css?v={cssv}">
 <script>try{{if(localStorage.getItem('sl-consent')!=='yes')document.documentElement.className+=' no-consent'}}catch(e){{document.documentElement.className+=' no-consent'}}</script>
 {schema}
