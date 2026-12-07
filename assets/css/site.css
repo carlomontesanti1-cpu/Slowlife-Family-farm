@@ -1025,3 +1025,5 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 /* homepage: photo under the "food journey" line */
 .hero-text .title .hero-photo { display: block; width: 100%; max-width: 600px; height: auto; aspect-ratio: 1600 / 893; object-fit: cover; border-radius: 6px; margin: 22px auto 0; }
 @media (min-width: 700px) { .hero-text .title .hero-photo { margin: 22px 0 0; } }
+
+.hero-text .pitch .journey-photo { display: block; width: 100%; height: auto; aspect-ratio: 1366 / 1130; object-fit: cover; border-radius: 6px; margin: -4px 0 2px; }
