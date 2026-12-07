@@ -997,9 +997,9 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 @media (max-width: 385px) { .bookbar { gap: 6px; } .bookbar .btn { padding: 8px 10px; } .bookbar .wa-bar { width: 36px; height: 36px; } .bookbar .info { font-size: 11px; } }
 
 /* homepage intro: short lead, one location line, one email line */
-.where-line { margin: 26px 0 0; width: 100%; font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); line-height: 1.9; text-wrap: balance; }
+.where-line { margin: -4px 0 0; width: 100%; font-size: 12.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); line-height: 1.7; text-wrap: balance; }
 .where-line span { margin: 0 0.35em; }
-.email-line { margin: 14px 0 0; width: 100%; font-size: 15.5px; color: var(--ink); }
+.email-line { margin: -10px 0 0; width: 100%; font-size: 15.5px; color: var(--ink); }
 .email-line a { display: inline; margin: 0; padding: 0; min-height: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .facts-note { margin: 28px 0 0; text-align: left; }
 @media (min-width: 900px) { .facts-note { margin: 28px auto 0; max-width: 720px; text-align: center; } }
