@@ -1048,3 +1048,7 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 
 .day-photo.day-table { aspect-ratio: 3 / 2; object-position: center 8%; }
 @media (min-width: 900px) { .day-photo.day-table { aspect-ratio: 16 / 9; object-position: center 4%; max-height: 520px; } }
+
+.food-band { padding-bottom: 0; }
+.food-band .food-band-grid { margin-bottom: clamp(44px, 5vw, 64px); }
+.food-band .btn { margin-bottom: clamp(44px, 5vw, 64px); }
