@@ -1055,3 +1055,6 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 
 .section.gallery:has(+ .section.faq) { padding-bottom: clamp(48px, 6vw, 80px); }
 .section.gallery + .section.faq { padding-top: 0; }
+
+.section.menu-day:has(+ .celebrate) { padding-bottom: 0; }
+.section.menu-day + .celebrate { margin-top: clamp(12px, 2vw, 24px); }
