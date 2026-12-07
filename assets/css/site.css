@@ -1042,3 +1042,6 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .contact .ways a.private-line span { padding-bottom: 5px; border-bottom: 1px solid rgba(0,0,0,.35); }
 .contact .ways a.private-line:hover span { border-bottom-color: var(--ink); }
 @media (max-width: 359px) { .contact .ways a.private-line { font-size: 10px; letter-spacing: 0.16em; } }
+
+.os-chapter { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 700px) { .os-chapter { padding-bottom: 44px; } .os-body { padding-top: 14px; } .os-chapter h2, .os-hosts h2 { margin: 10px 0 16px; } }
