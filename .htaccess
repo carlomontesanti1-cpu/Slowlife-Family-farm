@@ -4,6 +4,14 @@ Options -Indexes
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
+# old addresses from the previous WordPress site -> new pages (Dec 8, 2026). Never matches blog/ or journal/.
+RewriteRule ^(?:index\.php/)?(?:about-us|rural-archaeology-sicily-living-landscape|future-of-organic-hospitality-sicily)/?$ https://www.slowlifefamilyfarm.com/our-story.html [L,R=301]
+RewriteRule ^(?:index\.php/)?(?:contact-us)/?$ https://www.slowlifefamilyfarm.com/plan-your-visit.html [L,R=301]
+RewriteRule ^(?:index\.php/)?(?:terms-and-agreements)/?$ https://www.slowlifefamilyfarm.com/terms.html [L,R=301]
+RewriteRule ^(?:index\.php/)?(?:organic-farm-tour-sicily)/?$ https://www.slowlifefamilyfarm.com/organic-garden.html [L,R=301]
+RewriteRule ^(?:index\.php/)?(?:from-farm-to-table-in-siracusa|traditional-sicilian-recipes-that-tell-a-story|private-chef-versus-farm-host-sicily|authentic-sicilian-dishes-worth-seeking-out)/?$ https://www.slowlifefamilyfarm.com/the-sunday-lunch.html [L,R=301]
+RewriteRule ^(?:index\.php/)?(?:handmade-busiate-tutorial-sicilian-pasta|how-to-mill-heirloom-wheat-sicilian-pasta|heirloom-wheat-pasta-workshop-sicily|how-to-make-sicilian-ravioli|why-are-ancient-grains-flavorful|authentic-sicilian-cooking-class)/?$ https://www.slowlifefamilyfarm.com/cook-with-us.html [L,R=301]
+RewriteRule ^(?:index\.php/)?(?:nature-hikes-and-historical-tour|nature-hikes|hello-world|hello-world-2|luxury-rural-travel-trends-sicily|carbon-neutral-hospitality-trends|english-speaking-farm-reviews-what-matters)/?$ https://www.slowlifefamilyfarm.com/ [L,R=301]
 # always https
 RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
