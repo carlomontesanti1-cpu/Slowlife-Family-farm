@@ -54,5 +54,75 @@
   "page": "https://commons.wikimedia.org/wiki/File:Piazza_del_Popolo,_Palazzolo_Acreide.jpg",
   "w": 1280,
   "h": 853
+ },
+ "noto-cathedral-steps": {
+  "artist": "Pasquale Relvini",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto,_la_Cattedrale_di_San_Nicol%C3%B2.jpg",
+  "w": 1280,
+  "h": 984
+ },
+ "noto-porta-reale": {
+  "artist": "Bernard Gagnon",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Porta_Reale_(Noto)_01.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "noto-palazzo-ducezio": {
+  "artist": "Pasquale Relvini",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto_Palazzo_Ducezio.jpg",
+  "w": 1280,
+  "h": 715
+ },
+ "noto-nicolaci-balcony": {
+  "artist": "sailko",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto,_palazzo_nicolaci,_balconi_02_cavalli_rampanti.JPG",
+  "w": 1280,
+  "h": 999
+ },
+ "noto-panorama": {
+  "artist": "TheRukk",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_Noto_01.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "granita-brioche": {
+  "artist": "Giovanni.grasso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Granita_ai_gusti_mandorla_e_cioccolato_con_brioche_siciliana.jpg",
+  "w": 1280,
+  "h": 720
+ },
+ "noto-infiorata": {
+  "artist": "giomodica",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto_-_L%27infiorata_2009_-_panoramio.jpg",
+  "w": 1280,
+  "h": 1171
+ },
+ "noto-antica-gate": {
+  "artist": "Mboesch",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Noto-antica-stadttor.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "tellaro-mosaic": {
+  "artist": "Giovanni from Catania, Sicily",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Villa_Romana_del_Tellaro_-_Tiger_(2499613161).jpg",
+  "w": 1280,
+  "h": 857
+ },
+ "noto-corso": {
+  "artist": "trolvag",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Corso_Vittorio_Emanuele,_Noto_SR,_Sicily,_Italy_-_panoramio_(1).jpg",
+  "w": 1280,
+  "h": 719
  }
 }

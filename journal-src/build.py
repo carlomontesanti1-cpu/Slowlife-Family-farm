@@ -39,12 +39,12 @@ HEAD = '''<!doctype html>
 </head>
 <body>
 '''
-CSSV = '4'
+CSSV = '5'
 def esc(s): return html.escape(s, quote=True)
 def nice(d): return datetime.date.fromisoformat(d).strftime('%B %-d, %Y')
 PHOTOS = json.load(open(os.path.join(ROOT, 'journal-src/photos.json'), encoding='utf8'))
 CREDITS = json.load(open(os.path.join(ROOT, 'journal-src/credits.json'), encoding='utf8'))
-LICENSES = {'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/', 'CC BY 2.5': 'https://creativecommons.org/licenses/by/2.5/', 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/'}
+LICENSES = {'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/', 'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/', 'CC BY 2.5': 'https://creativecommons.org/licenses/by/2.5/', 'CC0': 'https://creativecommons.org/publicdomain/zero/1.0/'}
 def figure(key):
     ph = PHOTOS[key]; credit = ''
     if key in CREDITS:
@@ -52,6 +52,12 @@ def figure(key):
         lic_html = f'<a href="{LICENSES[lic]}" rel="nofollow noopener" target="_blank">{esc(lic)}</a>' if lic in LICENSES else esc(lic)
         credit = f' <span class="jr-credit">Photo: <a href="{c["page"]}" rel="nofollow noopener" target="_blank">{esc(c["artist"])}, Wikimedia Commons</a>, {lic_html}.</span>'
     return f'<figure><img src="/journal/img/{key}.jpg" alt="{esc(ph["alt"])}" loading="lazy" width="1600" height="1067"><figcaption>{esc(ph["caption"])}{credit}</figcaption></figure>'
+def hero_credit(a):
+    key = a['image'].rsplit('.', 1)[0]
+    if key not in CREDITS: return ''
+    c = CREDITS[key]; lic = c['license']
+    lic_html = f'<a href="{LICENSES[lic]}" rel="nofollow noopener" target="_blank">{esc(lic)}</a>' if lic in LICENSES else esc(lic)
+    return f'\n<p class="jr-credit jr-hero-credit">Photo: <a href="{c["page"]}" rel="nofollow noopener" target="_blank">{esc(c["artist"])}, Wikimedia Commons</a>, {lic_html}.</p>'
 def with_photos(a):
     body = a['body']; missing = []
     def rep(m):
@@ -77,7 +83,7 @@ for a in arts:
 <h1>{esc(a['title'])}</h1>
 <p class="jr-by">By Carlo and Jessie · {nice(a['date'])}</p>
 </header>
-<img class="jr-hero" src="/journal/img/{a['image']}" alt="{esc(a['image_alt'])}" width="1600" height="1067">
+<img class="jr-hero" src="/journal/img/{a['image']}" alt="{esc(a['image_alt'])}" width="1600" height="1067">{hero_credit(a)}
 <div class="jr-body">
 {with_photos(a)}
 <h2>Questions and answers</h2>

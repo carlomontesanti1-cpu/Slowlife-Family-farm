@@ -66,5 +66,49 @@
  "palazzolo-piazza-del-popolo": {
   "alt": "Piazza del Popolo in Palazzolo Acreide, with the baroque church of San Sebastiano and the town hall",
   "caption": "Piazza del Popolo, Palazzolo Acreide."
+ },
+ "noto-cathedral-steps": {
+  "alt": "The cathedral of Noto at the top of its wide staircase",
+  "caption": "The cathedral of Noto."
+ },
+ "noto-porta-reale": {
+  "alt": "Porta Reale, the stone arch at the entrance to the main street of Noto, seen from above",
+  "caption": "Porta Reale, the gate to the Corso."
+ },
+ "noto-palazzo-ducezio": {
+  "alt": "Palazzo Ducezio, the town hall of Noto, with its row of arches",
+  "caption": "Palazzo Ducezio, the town hall, faces the cathedral."
+ },
+ "noto-nicolaci-balcony": {
+  "alt": "Carved stone figures holding up a balcony of Palazzo Nicolaci in Noto",
+  "caption": "Carved figures under a balcony of Palazzo Nicolaci."
+ },
+ "noto-panorama": {
+  "alt": "The rooftops of Noto and the countryside seen from above",
+  "caption": "Noto from above."
+ },
+ "granita-brioche": {
+  "alt": "A glass of almond and chocolate granita with brioche in a basket",
+  "caption": "Granita with brioche, the Sicilian summer breakfast."
+ },
+ "noto-infiorata": {
+  "alt": "Via Nicolaci in Noto covered with a carpet of flower petals during the Infiorata",
+  "caption": "Via Nicolaci during the Infiorata."
+ },
+ "noto-antica-gate": {
+  "alt": "A stone gate in the old walls of Noto Antica",
+  "caption": "A gate of Noto Antica, the town before the earthquake."
+ },
+ "tellaro-mosaic": {
+  "alt": "A tiger in a Roman floor mosaic at the Villa del Tellaro",
+  "caption": "A tiger in the mosaics of the Villa del Tellaro."
+ },
+ "noto-corso": {
+  "alt": "Corso Vittorio Emanuele in Noto, with Porta Reale at the end of the street",
+  "caption": "The Corso, looking back to Porta Reale."
+ },
+ "garden-vegetables-table": {
+  "alt": "A basket of peppers, tomatoes and eggplants just picked from the garden",
+  "caption": "What is ripe becomes the menu."
  }
 }
