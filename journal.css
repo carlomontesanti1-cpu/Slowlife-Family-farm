@@ -32,3 +32,5 @@
 .jr-card:hover h2 { text-decoration: underline; text-underline-offset: 4px; }
 .jr-credit { display: block; margin-top: 2px; font-size: 12.5px; color: #6a6a6a; }
 .jr-body .jr-credit a { color: inherit; }
+.jr-hero-credit { margin: 8px 0 0; }
+.jr-hero-credit a { color: inherit; }
