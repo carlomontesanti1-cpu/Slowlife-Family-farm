@@ -1074,3 +1074,7 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
   .chapters > .chapter:last-child > .num, .chapters > .chapter:last-child > h3, .chapters > .chapter:last-child > p { padding-left: var(--pad); padding-right: var(--pad); }
   .chapters > .chapter:last-child .clip-sound, .chapters > .chapter:last-child video { border-radius: 0; }
 }
+
+/* Homepage: small "Every day of the week" at the end of the closing line */
+.journey-close .journey-days { white-space: nowrap; font-size: 11.5px; font-weight: 500; letter-spacing: 0; color: var(--muted); margin-left: 4px; }
+@media (min-width: 701px) { .journey-close .journey-days { font-size: 13px; margin-left: 6px; } }
