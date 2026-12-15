@@ -124,5 +124,82 @@
   "page": "https://commons.wikimedia.org/wiki/File:Corso_Vittorio_Emanuele,_Noto_SR,_Sicily,_Italy_-_panoramio_(1).jpg",
   "w": 1280,
   "h": 719
+ },
+ "ortigia-from-the-sea": {
+  "artist": "AndreaCT78",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ortigia_(SR).jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "siracusa-temple-of-apollo": {
+  "artist": "Pymouss",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siracusa_-_Tempio_di_Apollo_20240103-01.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "ortigia-fonte-aretusa": {
+  "artist": "Rollopack",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fonte_Aretusa_e_papiro.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "ortigia-castello-maniace": {
+  "artist": "Phyrexian",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siracusa_-_Castello_Maniace_3243.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "siracusa-ear-of-dionysius": {
+  "artist": "Harvey Barrison",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orecchio_di_Dionisio_(Siracusa).jpg",
+  "w": 1280,
+  "h": 857
+ },
+ "siracusa-duomo-columns": {
+  "artist": "Palickap",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Siracusa,_Duomo,_colonne.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "ortigia-lungomare-levante": {
+  "artist": "Ввласенко",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lungomare_di_Levante_Ortigia._Syracuse,_Italy.jpg",
+  "w": 1280,
+  "h": 813
+ },
+ "siracusa-santa-lucia-al-sepolcro": {
+  "artist": "Davide Mauro",
+  "license": "CC BY-SA 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:S.Lucia_al_sepolcro2.JPG",
+  "w": 1280,
+  "h": 960
+ },
+ "ortigia-market-swordfish": {
+  "artist": "Giovanni Dall'Orto",
+  "license": "Attribution",
+  "page": "https://commons.wikimedia.org/wiki/File:Pescespada_al_mercato_di_Ortigia,_Siracusa_-_Foto_Giovanni_Dall%27Orto,_20_marzo_2014.jpg",
+  "w": 1280,
+  "h": 855
+ },
+ "ortigia-ponte-umbertino": {
+  "artist": "Marco Brunetti",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Syracuse,_bridge_Umbertino_for_Ortigia.jpg",
+  "w": 1280,
+  "h": 850
+ },
+ "siracusa-santa-lucia-feast": {
+  "artist": "Samydm88",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Santa_Lucia_a_Siracusa_(cropped).JPG",
+  "w": 1280,
+  "h": 710
  }
 }
