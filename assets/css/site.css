@@ -1079,3 +1079,13 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .journey-close { font-size: clamp(13.5px, 4.45vw, 21px); text-wrap: balance; }
 .journey-close .journey-days { font: inherit; color: inherit; letter-spacing: inherit; }
 @media (min-width: 701px) { .journey-close { font-size: clamp(19px, 1.75vw, 24px); } }
+
+/* Plan your visit: dates, hours, price and one button, right under the headline */
+.visit-plan { text-align: center; padding-top: clamp(26px, 4vw, 44px); padding-bottom: clamp(30px, 5vw, 56px); display: flex; flex-direction: column; align-items: center; }
+.visit-plan .eyebrow { font-size: clamp(11px, 3vw, 13px); letter-spacing: 0.16em; }
+.visit-plan .vp-hours { margin: 10px 0 0; font-size: clamp(15px, 4vw, 18px); color: var(--muted); }
+.visit-plan .vp-price { margin: 22px 0 0; font-size: clamp(24px, 6.4vw, 34px); font-weight: 300; letter-spacing: -0.015em; line-height: 1.2; }
+.visit-plan .vp-price span { display: block; margin-top: 8px; font-size: clamp(13px, 3.5vw, 15px); letter-spacing: 0; color: var(--muted); }
+.visit-plan .btn { margin-top: 26px; }
+.visit-plan .vp-note { margin: 22px auto 0; max-width: 460px; font-size: clamp(13px, 3.5vw, 14.5px); line-height: 1.6; color: var(--muted); }
+.visit-plan .vp-note a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
