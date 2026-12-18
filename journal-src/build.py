@@ -90,7 +90,7 @@ for a in arts:
 <div class="jr-faq">
 {faq}</div>
 <div class="jr-cta">
-<p>There is a seat for you at our table. The Sicilian Sunday lunch, every day of the week, from April 1 to November 1.</p>
+<p>There is a seat for you at our table. The Sicilian Sunday lunch, every day of the week, from March 26 to November 1.</p>
 <a class="btn" href="/the-sunday-lunch.html">See the day</a>
 <p class="jr-note">Please <a href="mailto:info@slowlifefamilyfarm.com">email us</a> before you book. We are often full.</p>
 </div>

@@ -7,7 +7,7 @@ Where they differ from CLAUDE.md, CLAUDE.md wins: leave out the word "organic", 
 
 Slowlife Family Farm is a family farm near Canicattini Bagni, southeastern Sicily, inside the Grand Canyon of Sicily: 25 min from Noto, 30 from Siracusa and Ortigia, 45 from Ragusa. Hosts Carlo and Jessie, since 2013. Rated 5.0 on Google, 650+ reviews.
 
-One experience, "Cook with us from farm to table": a full-day food journey into Sicilian tradition, every day April 1 to November 1, 9:30 AM to 3:30-4:00 PM. Guests pick vegetables in the organic garden, taste natural white wine with five cheeses in a cellar in a 2,000-year-old cave, taste our olive oil, grind wheat at our 1956 stone mill, make ravioli by hand and cook 10 to 15 Sicilian dishes together, some on a wood fire. Then an unlimited, mostly vegetarian banquet, an ancient table game of sharing (never explain its rules) and, in summer, a river swim. A whole day in a family home, not a short class or a winery.
+One experience, "Cook with us from farm to table": a full-day food journey into Sicilian tradition, every day March 26 to November 1, 9:30 AM to 3:30-4:00 PM. Guests pick vegetables in the organic garden, taste natural white wine with five cheeses in a cellar in a 2,000-year-old cave, taste our olive oil, grind wheat at our 1956 stone mill, make ravioli by hand and cook 10 to 15 Sicilian dishes together, some on a wood fire. Then an unlimited, mostly vegetarian banquet, an ancient table game of sharing (never explain its rules) and, in summer, a river swim. A whole day in a family home, not a short class or a winery.
 
 True details, one per article: we restored by hand a farmhouse roofless for 120 years; we grow 60% of our food; we keep seeds of Sicilian varieties.
 
@@ -68,7 +68,7 @@ Privacy and surprise: never give our address, a meeting point, GPS or map direct
 
 False claims: no "number one", "best in Sicily", "award-winning", "most reviewed" or "certified organic". No BBC or Netflix claims about the farm. No green claims: never say eco-friendly, sustainable, carbon neutral, zero impact or regenerative. Never invent reviews, guest quotes, guest names, celebrities, prices, dates, recipes, statistics, history or personal stories.
 
-Wrong picture of the day: not a tour, a hike, a winery visit, a restaurant, a show or a technical cooking class. Never call the table game a wine ceremony or a drinking game. No "unlimited wine". No diving. Do not promise fixed dishes; the menu follows the season. Do not promise swimming, weather, transport or free dates. No winter visits: the season is April 1 to November 1.
+Wrong picture of the day: not a tour, a hike, a winery visit, a restaurant, a show or a technical cooking class. Never call the table game a wine ceremony or a drinking game. No "unlimited wine". No diving. Do not promise fixed dishes; the menu follows the season. Do not promise swimming, weather, transport or free dates. No winter visits: the season is March 26 to November 1.
 
 Other businesses: never name or invent restaurants, hotels, guides, drivers, wineries or rival farms. Never name Airbnb, Tripadvisor or other booking sites. Name only towns, sights and dishes. Never speak badly of other places or people.
 
