@@ -1089,3 +1089,10 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .visit-plan .btn { margin-top: 26px; }
 .visit-plan .vp-note { margin: 22px auto 0; max-width: 460px; font-size: clamp(13px, 3.5vw, 14.5px); line-height: 1.6; color: var(--muted); }
 .visit-plan .vp-note a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
+
+/* Plan your visit: the dates and price block sits after the river video (phone: video, block, where we are) */
+#visit > .visit-plan { flex: 1 1 100%; padding: 0; }
+@media (min-width: 880px) {
+  #visit.split.reverse { flex-wrap: wrap; }
+  #visit > .visit-plan { order: 3; padding-top: 8px; }
+}
