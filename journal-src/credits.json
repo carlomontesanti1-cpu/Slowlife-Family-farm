@@ -201,5 +201,82 @@
   "page": "https://commons.wikimedia.org/wiki/File:Santa_Lucia_a_Siracusa_(cropped).JPG",
   "w": 1280,
   "h": 710
+ },
+ "ragusa-ibla-view": {
+  "artist": "Clemensfranz",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragusa_Ibla_2013.jpg",
+  "w": 1280,
+  "h": 848
+ },
+ "ragusa-ibla-panorama": {
+  "artist": "Hein56didden",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_Ragusa_Ibla.JPG",
+  "w": 1280,
+  "h": 940
+ },
+ "ragusa-santa-maria-delle-scale": {
+  "artist": "Fischer1961",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragusa_-_Santa_Maria_delle_Scale_-_20150523103045.jpg",
+  "w": 1280,
+  "h": 719
+ },
+ "ragusa-palazzo-cosentini": {
+  "artist": "Ludvig14",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragusa_CosentiniPalace_0144.jpg",
+  "w": 1280,
+  "h": 954
+ },
+ "ragusa-duomo-san-giorgio": {
+  "artist": "TeKappa",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_San_Giorgio_a_Ragusa_Ibla.jpg",
+  "w": 1280,
+  "h": 851
+ },
+ "ragusa-giardino-ibleo": {
+  "artist": "Andrea Comisi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Giardino_Ibleo_-_Ragusa_Ibla.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "ragusa-san-giovanni": {
+  "artist": "Peppepappa87",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragusa_-_Cattedrale_di_San_Giovanni_Battista_-.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "ragusano-cheese": {
+  "artist": "8w9d",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Caciocavallo_ragusano_(Cosacavaddu).jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "ragusa-scacce": {
+  "artist": "JuliaK",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Scacce_salsa-ricotta.jpg",
+  "w": 1280,
+  "h": 880
+ },
+ "donnafugata-castle": {
+  "artist": "Mboesch",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Castello-donnafugata-loggia.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "ragusa-ibla-hill": {
+  "artist": "Nicolas Chadeville",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ragusa_Ibla_in_Sicily.jpg",
+  "w": 1280,
+  "h": 960
  }
 }
