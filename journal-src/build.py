@@ -32,7 +32,7 @@ HEAD = '''<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap">
-<link rel="stylesheet" href="/assets/css/site.css?v=281">
+<link rel="stylesheet" href="/assets/css/site.css?v=282">
 <link rel="stylesheet" href="/journal/journal.css?v={cssv}">
 <script>try{{if(localStorage.getItem('sl-consent')!=='yes')document.documentElement.className+=' no-consent'}}catch(e){{document.documentElement.className+=' no-consent'}}</script>
 {schema}
@@ -92,7 +92,7 @@ for a in arts:
 <div class="jr-cta">
 <p>There is a seat for you at our table. The Sicilian Sunday lunch, every day of the week, from March 26 to November 1.</p>
 <a class="btn" href="/the-sunday-lunch.html">See the day</a>
-<p class="jr-note">Please <a href="mailto:info@slowlifefamilyfarm.com">email us</a> before you book. We are often full.</p>
+<p class="jr-note">Please <a href="mailto:info@slowlifefamilyfarm.com?subject=A%20day%20at%20SlowLife%20Family%20Farm&amp;body=Hello%20Carlo%20and%20Jessie%2C%0D%0A%0D%0AWe%20would%20love%20to%20join%20you%20for%20the%20Sunday%20lunch.%0D%0A%0D%0AWe%20are%20in%20Sicily%20from%20...%20to%20...%0D%0AAll%20the%20days%20we%20could%20come%3A%20%0D%0AAdults%3A%20%0D%0AChildren%2C%20with%20ages%3A%20%0D%0AShared%20table%2C%20or%20a%20private%20day%20just%20for%20us%3A%20%0D%0AWhere%20we%20are%20staying%3A%20%0D%0AWe%20need%20a%20trusted%20taxi%20organized%20%28yes%20%2F%20no%29%3A%20%0D%0AAllergies%2C%20or%20food%20we%20don%27t%20eat%3A%20%0D%0AHow%20we%20found%20you%20%28Google%2C%20Instagram%2C%20a%20friend%29%3A%20%0D%0A%0D%0AOur%20name%3A%20%0D%0A%0D%0ASee%20you%20at%20the%20table%21">email us</a> before you book. We are often full.</p>
 </div>
 </div>
 </article>

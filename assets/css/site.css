@@ -1096,3 +1096,9 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
   #visit.split.reverse { flex-wrap: wrap; }
   #visit > .visit-plan { order: 3; padding-top: 8px; }
 }
+
+/* Cook with us: write to us first, near the top of the page */
+.ask-first { display: flex; flex-direction: column; gap: 14px; }
+.ask-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+.ask-first p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 46ch; }
+@media (max-width: 385px) { .ask-btns .btn { padding: 14px 18px; font-size: 14px; } }
