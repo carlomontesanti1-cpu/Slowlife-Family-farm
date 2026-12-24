@@ -463,7 +463,11 @@
   var KEY = 'sl-consent', root = document.documentElement;
   var get = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
   var set = function (v) { try { localStorage.setItem(KEY, v); } catch (e) {} };
+  // Counting ad contacts needs its own yes: older choices, and "Play film", were only about films and reviews.
+  var ADS = 'sl-consent-ads';
+  var setAds = function (v) { try { localStorage.setItem(ADS, v); } catch (e) {} };
   var accept = function () { set('yes'); location.reload(); };
+  var acceptAll = function () { setAds('yes'); accept(); };
   var choice = get();
   if (choice === 'yes') {
     document.querySelectorAll('.ti-slot[data-ti]').forEach(function (slot) {
@@ -487,11 +491,11 @@
     bar = document.createElement('div');
     bar.className = 'cookie-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Cookie notice');
     bar.innerHTML = '<button type="button" class="cookie-x" aria-label="Close and continue without these cookies">×</button>' +
-      '<p><strong>Films and reviews.</strong> Some of our films come from YouTube, and our reviews from Trustindex. They may set cookies. Accept to see them, or continue without. <a href="privacy.html">Privacy and cookies</a></p>' +
+      '<p><strong>Films, reviews and ads.</strong> Some of our films come from YouTube, and our reviews from Trustindex. Google Ads counts when a visitor from our ads contacts us. They may set cookies. Accept them, or continue without. <a href="privacy.html">Privacy and cookies</a></p>' +
       '<div class="cookie-btns"><button type="button" class="cookie-no">Reject</button><button type="button" class="cookie-yes">Accept</button></div>';
     document.body.appendChild(bar);
-    var no = function () { var was = get(); set('no'); bar.remove(); bar = null; if (was === 'yes') location.reload(); };
-    bar.querySelector('.cookie-yes').addEventListener('click', accept);
+    var no = function () { var was = get(); set('no'); setAds('no'); bar.remove(); bar = null; if (was === 'yes') location.reload(); };
+    bar.querySelector('.cookie-yes').addEventListener('click', acceptAll);
     bar.querySelector('.cookie-no').addEventListener('click', no);
     bar.querySelector('.cookie-x').addEventListener('click', no);
   };
@@ -499,5 +503,28 @@
   document.querySelectorAll('[data-cookie-settings]').forEach(function (a) {
     a.addEventListener('click', function (e) { e.preventDefault(); show(); });
   });
+})();
+
+// ---------- Google Ads: count WhatsApp and email clicks (only after "Accept" in the cookie notice) ----------
+(function () {
+  var ok = false;
+  try { ok = localStorage.getItem('sl-consent') === 'yes' && localStorage.getItem('sl-consent-ads') === 'yes'; } catch (e) {}
+  if (!ok) return;
+  var ID = 'AW-16835556082', CONTACT = ID + '/EL2ICNe0jdQdEPLl6Ns-';
+  window.dataLayer = window.dataLayer || [];
+  var gtag = window.gtag = function () { window.dataLayer.push(arguments); };
+  gtag('consent', 'default', { ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'denied', analytics_storage: 'denied' });
+  gtag('js', new Date());
+  gtag('config', ID);
+  var sc = document.createElement('script');
+  sc.async = true; sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  document.head.appendChild(sc);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"], a[href^="mailto:"]');
+    if (!a) return;
+    // one count per visit, however many times the visitor taps
+    try { if (sessionStorage.getItem('sl-contact')) return; sessionStorage.setItem('sl-contact', '1'); } catch (x) {}
+    gtag('event', 'conversion', { send_to: CONTACT, value: 1.0, currency: 'EUR' });
+  }, true);
 })();
 
