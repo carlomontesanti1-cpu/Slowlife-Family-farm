@@ -29,6 +29,7 @@ Owner: Carlo Montesanti, with Jessie. Audience: American-English-speaking travel
 8. Price €150 per adult, €75 per child aged 2 to 13, under 2 free. 9:30 AM to 3:30/4:00 PM. Do not state the number of guests anywhere on the site.
 9. Use only the farm's own photos and videos for the farm, its food and its people. Exception: Journal articles about other places (towns, sights, reserves) get photos from Wikimedia Commons, with photographer, link and license in the caption. Never use a Wikimedia photo to show the farm.
 10. Everything must be responsive, always. Every photo, video, text block, menu or section that is added or changed has to work from a 320px phone to a 1920px monitor: no sideways scrolling, no clipped or overlapping text, no media wider than its frame. Check at phone, tablet and desktop widths before publishing.
+11. Contact buttons ("Email us your dates", WhatsApp) always go underneath the video, never above it (Carlo, Dec 24, 2026).
 
 See `TODO.md` for what is still open.
 
