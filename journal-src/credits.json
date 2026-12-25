@@ -278,5 +278,75 @@
   "page": "https://commons.wikimedia.org/wiki/File:Ragusa_Ibla_in_Sicily.jpg",
   "w": 1280,
   "h": 960
+ },
+ "modica-panorama": {
+  "artist": "Sabas88",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_di_Modica.jpg",
+  "w": 1053,
+  "h": 702
+ },
+ "modica-chocolate": {
+  "artist": "Andrea Critti",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cioccolato_di_Modica.jpg",
+  "w": 1279,
+  "h": 853
+ },
+ "modica-corso-umberto": {
+  "artist": "Effems",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Modica_-_Comune_di_Modica_-_2024-12-15_11-47-41_005.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "modica-duomo-san-giorgio": {
+  "artist": "Fiontain",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cathedral_of_San_Giorgio_in_Modica.JPG",
+  "w": 1280,
+  "h": 853
+ },
+ "modica-san-pietro": {
+  "artist": "Ass. La via delle Collegiate",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Duomo_di_San_Pietro_prospetto_esterno.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "modica-quasimodo-house": {
+  "artist": "Peppepappa87",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Modica_-_Museo_Casa_natale_di_Salvatore_Quasimodo_2.JPG",
+  "w": 1280,
+  "h": 853
+ },
+ "modica-castle-clock": {
+  "artist": "Alexdechi",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Orologio_del_castello_di_Modica.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "modica-mpanatigghi": {
+  "artist": "EraclitoPantaRei",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:%27Mpanatigghi_di_Modica_-_ph_Salvatore_Farina.jpg",
+  "w": 1279,
+  "h": 853
+ },
+ "modica-cava-ispica": {
+  "artist": "Davide Mauro",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Veduta_delle_grotte_di_Cava_d%27Ispica.jpg",
+  "w": 1280,
+  "h": 853
+ },
+ "modica-san-giorgio-stairs": {
+  "artist": "Giuseppe Basile 99",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Modica_-_Duomo_di_San_Giorgio_-_vista_scalinata.jpg",
+  "w": 1280,
+  "h": 853
  }
 }

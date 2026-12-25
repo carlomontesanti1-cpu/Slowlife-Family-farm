@@ -202,5 +202,49 @@
  "ragusa-ibla-hill": {
   "alt": "The roofs of Ragusa Ibla and the hills beyond, under a cloudy sky",
   "caption": "Ibla and the hills of the southeast."
+ },
+ "modica-panorama": {
+  "alt": "Modica seen from above, with houses covering the hill and the valley",
+  "caption": "Modica in the evening light."
+ },
+ "modica-chocolate": {
+  "alt": "Broken bars of dark Modica chocolate showing the grainy sugar inside, with hazelnuts and a lemon",
+  "caption": "Break a bar and you can see the grain of the sugar."
+ },
+ "modica-corso-umberto": {
+  "alt": "Corso Umberto in Modica, wet after rain, with people walking and houses climbing the hill behind",
+  "caption": "Corso Umberto after the rain."
+ },
+ "modica-duomo-san-giorgio": {
+  "alt": "The tower front of the Duomo of San Giorgio in Modica above its stairs and gardens",
+  "caption": "The Duomo of San Giorgio above its stairs."
+ },
+ "modica-san-pietro": {
+  "alt": "The church of San Pietro in Modica with statues of the apostles along its staircase",
+  "caption": "San Pietro and some of its twelve apostles."
+ },
+ "modica-quasimodo-house": {
+  "alt": "The wooden front door of the house where the poet Salvatore Quasimodo was born in Modica",
+  "caption": "The door of the house where Salvatore Quasimodo was born."
+ },
+ "modica-castle-clock": {
+  "alt": "The large clock face on the tower of the castle of Modica",
+  "caption": "The clock of the castle tower."
+ },
+ "modica-mpanatigghi": {
+  "alt": "Half-moon pastries from Modica on a white plate, one opened to show the dark filling",
+  "caption": "'Mpanatigghi, the half-moon sweets of Modica."
+ },
+ "modica-cava-ispica": {
+  "alt": "An old engraving of the cliffs and caves of Cava d'Ispica, with visitors beside the water",
+  "caption": "The caves of Cava d'Ispica in an engraving of the 1780s."
+ },
+ "modica-san-giorgio-stairs": {
+  "alt": "The stone stairs climbing through gardens toward the Duomo of San Giorgio in Modica",
+  "caption": "Wear good shoes. Modica is a town of stairs."
+ },
+ "farm-cooking-table": {
+  "alt": "Guests preparing vegetables and herbs together at a long wooden table outside the farmhouse",
+  "caption": "Cooking together outside our farmhouse."
  }
 }
