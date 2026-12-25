@@ -491,7 +491,7 @@
     bar = document.createElement('div');
     bar.className = 'cookie-bar'; bar.setAttribute('role', 'dialog'); bar.setAttribute('aria-label', 'Cookie notice');
     bar.innerHTML = '<button type="button" class="cookie-x" aria-label="Close and continue without these cookies">×</button>' +
-      '<p><strong>Films, reviews and ads.</strong> Some of our films come from YouTube, and our reviews from Trustindex. Google Ads counts when a visitor from our ads contacts us. They may set cookies. Accept them, or continue without. <a href="privacy.html">Privacy and cookies</a></p>' +
+      '<p><strong>Films, reviews and ads.</strong> Some of our films come from YouTube, and our reviews from Trustindex. Google Ads counts when a visitor from our ads contacts us. They may set cookies. Accept them, or continue without. <a href="/privacy.html">Privacy and cookies</a></p>' +
       '<div class="cookie-btns"><button type="button" class="cookie-no">Reject</button><button type="button" class="cookie-yes">Accept</button></div>';
     document.body.appendChild(bar);
     var no = function () { var was = get(); set('no'); setAds('no'); bar.remove(); bar = null; if (was === 'yes') location.reload(); };
