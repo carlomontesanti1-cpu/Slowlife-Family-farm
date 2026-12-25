@@ -246,5 +246,17 @@
  "farm-cooking-table": {
   "alt": "Guests preparing vegetables and herbs together at a long wooden table outside the farmhouse",
   "caption": "Cooking together outside our farmhouse."
+ },
+ "scicli-panorama": {
+  "alt": "Scicli at dusk seen from above, with lit streets and churches in the valley between dark hills",
+  "caption": "Scicli at dusk, from the hills above the town."
+ },
+ "scicli-san-matteo": {
+  "alt": "The long pale front of the church of San Matteo on its rocky hill above the houses of Scicli",
+  "caption": "San Matteo on its hill above Scicli."
+ },
+ "farm-tasting-table": {
+  "alt": "Bowls of olive oil, cheese, tomatoes, olives and bread on a patterned tablecloth in the shade",
+  "caption": "Oil, cheese and bread on our table."
  }
 }

@@ -39,7 +39,7 @@ HEAD = '''<!doctype html>
 </head>
 <body>
 '''
-CSSV = '5'
+CSSV = '6'
 def esc(s): return html.escape(s, quote=True)
 def nice(d): return datetime.date.fromisoformat(d).strftime('%B %-d, %Y')
 PHOTOS = json.load(open(os.path.join(ROOT, 'journal-src/photos.json'), encoding='utf8'))

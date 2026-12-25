@@ -348,5 +348,19 @@
   "page": "https://commons.wikimedia.org/wiki/File:Modica_-_Duomo_di_San_Giorgio_-_vista_scalinata.jpg",
   "w": 1280,
   "h": 853
+ },
+ "scicli-panorama": {
+  "artist": "Codas",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Panorama_di_Scicli_al_tramonto_01.jpg",
+  "w": 1280,
+  "h": 960
+ },
+ "scicli-san-matteo": {
+  "artist": "Julian Lupyan",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Church_of_San_Matteo_from_Afar,_Scicli.jpg",
+  "w": 1280,
+  "h": 853
  }
 }
