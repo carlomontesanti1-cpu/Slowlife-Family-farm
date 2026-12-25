@@ -1102,3 +1102,9 @@ img[src*="cellar-lesson"] { object-position: 22% 50%; }
 .ask-btns { display: flex; flex-wrap: wrap; gap: 12px; }
 .ask-first p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted); max-width: 46ch; }
 @media (max-width: 385px) { .ask-btns .btn { padding: 14px 18px; font-size: 14px; } }
+
+/* Computers and tablets: the opening film stays in view while the long text beside it scrolls */
+@media (min-width: 700px) {
+  #top > .hero-film { position: sticky; top: 24px; align-self: start; }
+  #top .hero-clip video { max-height: calc(100vh - 48px); }
+}
